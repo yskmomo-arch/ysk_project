@@ -1,0 +1,143 @@
+.weather-info {
+  margin-bottom: 3rem;
+}
+
+.weather-card {
+  background: var(--card-background);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.weather-icon-container {
+  flex-shrink: 0;
+}
+
+.weather-icon {
+  width: 100px;
+  height: 100px;
+}
+
+.weather-emoji {
+  font-size: 80px;
+  display: block;
+}
+
+.weather-details {
+  flex: 1;
+}
+
+.weather-location {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.weather-description {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+}
+
+.weather-temp {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.temp-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.temp-unit {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.weather-extra {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.refresh-weather-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: var(--shadow);
+}
+
+.refresh-weather-button:hover {
+  background: #4f46e5;
+  transform: rotate(180deg);
+}
+
+.weather-message {
+  margin-top: 1.5rem;
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 100%);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.weather-message p {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .weather-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  
+  .weather-location {
+    font-size: 1.5rem;
+  }
+  
+  .temp-value {
+    font-size: 2.5rem;
+  }
+  
+  .weather-extra {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .refresh-weather-button {
+    position: static;
+    margin-top: 1rem;
+  }
+}
+

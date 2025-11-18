@@ -1,0 +1,36 @@
+.footer {
+  background: var(--text-primary);
+  color: white;
+  padding: 2rem 1rem;
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.9;
+}
+
+.footer-note {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.5rem 1rem;
+  }
+  
+  .footer-text,
+  .footer-note {
+    font-size: 0.8rem;
+  }
+}
+
